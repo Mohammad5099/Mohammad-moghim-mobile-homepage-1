@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile Homepage - Mohammad</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">M</div>
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <nav id="mobileMenu" class="mobile-menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="background-text">MOHAMMAD</div>
+
+        <h1 class="hero-title">
+            HELLO, MY NAME IS <br>
+            <span class="name">MOHAMMAD</span>
+        </h1>
+
+        <p class="hero-desc">
+            i'm network Specialist
+        </p>
+    </section>
+
+    <!-- QUICK STATS -->
+    <section class="stats">
+        <div class="stat-card">
+            <h3>0</h3>
+            <p>Projects</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>3+</h3>
+            <p>Skills</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>3 yrs</h3>
+            <p>Experience</p>
+        </div>
+    </section>
+
+    <!-- PROJECTS SCROLLER -->
+    <section class="projects">
+        <h2>Projects</h2>
+
+    </section>
+
+    <!-- CTA BUTTON -->
+    <a class="cta-btn" href="#">Let's Work Together</a>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("mobileMenu").classList.toggle("show");
+        }
+    </script>
+
+</body>
+</html>
